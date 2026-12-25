@@ -1,0 +1,150 @@
+{
+  "svs": {
+    "title": "SVS · 歌声合成",
+    "files": [
+      {
+        "name": "model-mf.pt",
+        "size": 2822276153,
+        "sha256": "99a8e26efce24b75bca9dcebe3455841d478643da7da0290a903c3cca5fa5d61",
+        "url": "https://huggingface.co/Soul-AILab/SoulX-Singer/resolve/ecbb8cd605dcd557e15637b3327230cd933dcad8/model-mf.pt"
+      }
+    ]
+  },
+  "svc": {
+    "title": "SVC · 换声",
+    "files": [
+      {
+        "name": "model-svc-mf.pt",
+        "size": 2798156352,
+        "sha256": "5803999d5495ac9a39a2fd0f09b8514496002ac5051f2c01b9901caf927916fc",
+        "url": "https://huggingface.co/Soul-AILab/SoulX-Singer/resolve/ecbb8cd605dcd557e15637b3327230cd933dcad8/model-svc-mf.pt"
+      }
+    ]
+  },
+  "pitch": {
+    "title": "RMVPE · 音高转录",
+    "files": [
+      {
+        "name": "rmvpe/rmvpe.pt",
+        "size": 181184272,
+        "sha256": "6d62215f4306e3ca278246188607209f09af3dc77ed4232efdd069798c4ec193",
+        "url": "https://huggingface.co/Soul-AILab/SoulX-Singer-Preprocess/resolve/83dc50289d22a81b1e9998f5b9e111aef7c1fdcd/rmvpe/rmvpe.pt"
+      }
+    ]
+  },
+  "asr": {
+    "title": "Paraformer · 中文歌词",
+    "files": [
+      {
+        "name": "speech_seaco_paraformer_large_asr_nat-zh-cn-16k-common-vocab8404-pytorch/model.pt",
+        "size": 989763045,
+        "sha256": "3d491689244ec5dfbf9170ef3827c358aa10f1f20e42a7c59e15e688647946d1",
+        "url": "https://huggingface.co/Soul-AILab/SoulX-Singer-Preprocess/resolve/83dc50289d22a81b1e9998f5b9e111aef7c1fdcd/speech_seaco_paraformer_large_asr_nat-zh-cn-16k-common-vocab8404-pytorch/model.pt"
+      },
+      {
+        "name": "speech_seaco_paraformer_large_asr_nat-zh-cn-16k-common-vocab8404-pytorch/tokens.json",
+        "size": 93676,
+        "sha256": "2b20c2b12572d682afff84ce1c8d560f67b8b32a4c1f21567411d141ed352127",
+        "url": "https://huggingface.co/Soul-AILab/SoulX-Singer-Preprocess/resolve/83dc50289d22a81b1e9998f5b9e111aef7c1fdcd/speech_seaco_paraformer_large_asr_nat-zh-cn-16k-common-vocab8404-pytorch/tokens.json"
+      },
+      {
+        "name": "speech_seaco_paraformer_large_asr_nat-zh-cn-16k-common-vocab8404-pytorch/am.mvn",
+        "size": 11203,
+        "sha256": "29b3c740a2c0cfc6b308126d31d7f265fa2be74f3bb095cd2f143ea970896ae5",
+        "url": "https://huggingface.co/Soul-AILab/SoulX-Singer-Preprocess/resolve/83dc50289d22a81b1e9998f5b9e111aef7c1fdcd/speech_seaco_paraformer_large_asr_nat-zh-cn-16k-common-vocab8404-pytorch/am.mvn"
+      },
+      {
+        "name": "speech_seaco_paraformer_large_asr_nat-zh-cn-16k-common-vocab8404-pytorch/config.yaml",
+        "size": 3477,
+        "sha256": "6602efa95e4c7248e1d1030f7ff454a3c9af0f57c335ed87f35260cd7faec35d",
+        "url": "https://huggingface.co/Soul-AILab/SoulX-Singer-Preprocess/resolve/83dc50289d22a81b1e9998f5b9e111aef7c1fdcd/speech_seaco_paraformer_large_asr_nat-zh-cn-16k-common-vocab8404-pytorch/config.yaml"
+      },
+      {
+        "name": "speech_seaco_paraformer_large_asr_nat-zh-cn-16k-common-vocab8404-pytorch/configuration.json",
+        "size": 478,
+        "sha256": "1acac324430b5a4680ef5ee2947575443ab2039a92c8a0551665f6bc9a606b41",
+        "url": "https://huggingface.co/Soul-AILab/SoulX-Singer-Preprocess/resolve/83dc50289d22a81b1e9998f5b9e111aef7c1fdcd/speech_seaco_paraformer_large_asr_nat-zh-cn-16k-common-vocab8404-pytorch/configuration.json"
+      },
+      {
+        "name": "speech_seaco_paraformer_large_asr_nat-zh-cn-16k-common-vocab8404-pytorch/seg_dict",
+        "size": 8287834,
+        "sha256": "59a2ef803a3f1648ad03a2e1480db1c1ee0c0d7dc4ef4dbd16cea33944329022",
+        "url": "https://huggingface.co/Soul-AILab/SoulX-Singer-Preprocess/resolve/83dc50289d22a81b1e9998f5b9e111aef7c1fdcd/speech_seaco_paraformer_large_asr_nat-zh-cn-16k-common-vocab8404-pytorch/seg_dict"
+      }
+    ]
+  },
+  "separate": {
+    "title": "Mel-Band RoFormer · 人声分离",
+    "files": [
+      {
+        "name": "mel-band-roformer-karaoke/mel_band_roformer_karaoke_becruily.ckpt",
+        "size": 1719139254,
+        "sha256": "d3aa262ac01df870b9fc033e9c7b6cad33fe04fc9c148b6c40841326a515a0e0",
+        "url": "https://huggingface.co/Soul-AILab/SoulX-Singer-Preprocess/resolve/83dc50289d22a81b1e9998f5b9e111aef7c1fdcd/mel-band-roformer-karaoke/mel_band_roformer_karaoke_becruily.ckpt"
+      },
+      {
+        "name": "mel-band-roformer-karaoke/config_karaoke_becruily.yaml",
+        "size": 1724,
+        "sha256": "462e2b247d818376771c071f6e1eb88d5fd5fe27d8c326d51f967912de818642",
+        "url": "https://huggingface.co/Soul-AILab/SoulX-Singer-Preprocess/resolve/83dc50289d22a81b1e9998f5b9e111aef7c1fdcd/mel-band-roformer-karaoke/config_karaoke_becruily.yaml"
+      }
+    ]
+  },
+  "whisper": {
+    "title": "Whisper Base · 换声编码器",
+    "files": [
+      {
+        "name": "config.json",
+        "size": 1983,
+        "sha256": "a153c53883a6799b6f056b4a8d1a515c9926d03994682ba88a7616618d7da0c1",
+        "url": "https://huggingface.co/openai/whisper-base/resolve/e37978b90ca9030d5170a5c07aadb050351a65bb/config.json"
+      },
+      {
+        "name": "preprocessor_config.json",
+        "size": 184990,
+        "sha256": "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666",
+        "url": "https://huggingface.co/openai/whisper-base/resolve/e37978b90ca9030d5170a5c07aadb050351a65bb/preprocessor_config.json"
+      },
+      {
+        "name": "model.safetensors",
+        "size": 290403936,
+        "sha256": "07cadb9f25677c8d50df603e66a98fbd842cce45047139baeb16e6219a1e807b",
+        "url": "https://huggingface.co/openai/whisper-base/resolve/e37978b90ca9030d5170a5c07aadb050351a65bb/model.safetensors"
+      }
+    ]
+  },
+  "rosvot": {
+    "title": "ROSVOT · 音符",
+    "files": [
+      {
+        "name": "rosvot/rosvot/model.pt",
+        "size": 144674420,
+        "sha256": "7501fb5f913d971c2f51bcb3063b930027b03206581820a4d2bfdc394c9c3fcb",
+        "url": "https://huggingface.co/Soul-AILab/SoulX-Singer-Preprocess/resolve/83dc50289d22a81b1e9998f5b9e111aef7c1fdcd/rosvot/rosvot/model.pt"
+      },
+      {
+        "name": "rosvot/rosvot/config.yaml",
+        "size": 3189,
+        "sha256": "6bccb2becf6c69dc7b60ecf4b4253854a70fda9b30d63838cd300b18da74abb4",
+        "url": "https://huggingface.co/Soul-AILab/SoulX-Singer-Preprocess/resolve/83dc50289d22a81b1e9998f5b9e111aef7c1fdcd/rosvot/rosvot/config.yaml"
+      },
+      {
+        "name": "rosvot/rmvpe/model.pt",
+        "size": 368492925,
+        "sha256": "19dc1809cf4cdb0a18db93441816bc327e14e5644b72eeaae5220560c6736fe2",
+        "url": "https://huggingface.co/Soul-AILab/SoulX-Singer-Preprocess/resolve/83dc50289d22a81b1e9998f5b9e111aef7c1fdcd/rosvot/rmvpe/model.pt"
+      }
+    ]
+  },
+  "parakeet": {
+    "title": "Parakeet TDT · 英文歌词",
+    "files": [
+      {
+        "name": "parakeet-tdt-0.6b-v2/parakeet-tdt-0.6b-v2.nemo",
+        "size": 2472222720,
+        "sha256": "d99e39955c9d3d0350d8fb7c75e40c64a2b2eaeb003883d7c941fd2e8747b28c",
+        "url": "https://huggingface.co/Soul-AILab/SoulX-Singer-Preprocess/resolve/83dc50289d22a81b1e9998f5b9e111aef7c1fdcd/parakeet-tdt-0.6b-v2/parakeet-tdt-0.6b-v2.nemo"
+      }
+    ]
+  }
+}

@@ -19,6 +19,19 @@
 
 ---
 
+## Loxi Singer Studio
+
+[Loxi Singer Studio](Loxi-Singer-Studio/README.md) brings SoulX-Singer to a desktop piano roll. Import a recording or MIDI file, edit lyrics and pitch, and render vocals locally. Get the macOS, Windows or Linux installer from [Releases](https://github.com/Soul-AILab/SoulX-Singer/releases). To build from source, start in the `Loxi-Singer-Studio` directory and follow the [build guide](Loxi-Singer-Studio/docs/build.md).
+
+<details>
+<summary>Preview the editor</summary>
+
+![Loxi Singer Studio in light mode with MIDI tracks and a vocal waveform](assets/loxi-studio.png)
+
+</details>
+
+---
+
 ## 🎵 Overview
 
 **SoulX-Singer** is a high-fidelity, zero-shot singing voice synthesis model that enables users to generate realistic singing voices for unseen singers. It supports **melody-conditioned (F0 contour)** and **score-conditioned (MIDI notes)** control for precise pitch, rhythm, and expression.

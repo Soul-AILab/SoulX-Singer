@@ -1,0 +1,32 @@
+Loxi Singer Studio · Loxinity
+
+The engine contains code and a Mandarin reference sample from Soul-AILab/SoulX-Singer
+(base commit 81aeb3ae, Apache License 2.0).
+Studio changes include device placement, local Whisper loading, audio decoding,
+lazy stage loading and phrase rendering.
+The Mel-Band RoFormer and RMVPE implementations retain their upstream credits.
+The inference modules under engine/preprocess/tools/note_transcription are adapted
+from Soul-AILab/SoulX-Singer (ROSVOT by RickyL-2000, https://github.com/RickyL-2000/ROSVOT).
+Studio uses its own chunking, lyric alignment and inference adapter, and includes
+a PyTorch inference implementation for NVIDIA Parakeet TDT 0.6B v2.
+Model weights are distributed separately by their respective publishers.
+The desktop runtime includes dynamically linked Qt for Python / Qt (LGPLv3)
+and pygame (LGPL). The unmodified wheels and their license files can be obtained
+from PyPI. Qt source: https://download.qt.io/official_releases/qt/6.8/6.8.3/
+Python source and license: https://www.python.org/downloads/
+
+The 100 prompt recordings for 50 singers under engine/examples/presets are from
+Soul-AILab/SoulX-Singer-Eval-Dataset, CC BY-NC 4.0.
+https://huggingface.co/datasets/Soul-AILab/SoulX-Singer-Eval-Dataset
+https://creativecommons.org/licenses/by-nc/4.0/
+The recordings were encoded as 44.1 kHz FLAC (48 kHz originals resampled).
+The word-level annotations were converted to Studio JSON with pronunciations,
+normalized rests and 50 Hz F0 estimates. These samples are for noncommercial use.
+
+Cantonese readings use ToJyutping 3.2.0 (BSD-2-Clause).
+English readings use the CMU Pronouncing Dictionary bundled with cmudict 1.1.1.
+Its copyright and license are in engine/soulxsinger/utils/phoneme/CMUDICT-LICENSE.
+
+The optional VST3 worker uses the separately installed Pedalboard (GPL-3.0)
+and reuses NumPy where available. Pedalboard and third-party VST plugins are not bundled here.
+https://github.com/spotify/pedalboard
