@@ -8,6 +8,7 @@
     <img src="assets/soulx-logo.png" alt="SoulX-Logo" style="height:85px;">
   </p>
   <p>
+    <a href="https://github.com/Soul-AILab/SoulX-Singer/releases/latest"><img src="https://img.shields.io/badge/Loxi%20Singer%20Studio-Download-6758F5" alt="Download Loxi Singer Studio"></a>
     <a href="https://soul-ailab.github.io/soulx-singer/"><img src="https://img.shields.io/badge/Demo-Page-lightgrey" alt="Demo Page"></a>
     <a href="https://huggingface.co/spaces/Soul-AILab/SoulX-Singer"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HF%20Space-Online%20Demo-ffda16" alt="HF Space Demo"></a>
     <a href="https://huggingface.co/Soul-AILab/SoulX-Singer"><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-blue' alt="HF-model"></a>
@@ -24,6 +25,14 @@
 **SoulX-Singer** is a high-fidelity, zero-shot singing voice synthesis model that enables users to generate realistic singing voices for unseen singers. It supports **melody-conditioned (F0 contour)** and **score-conditioned (MIDI notes)** control for precise pitch, rhythm, and expression.
 
 **SoulX-Singer-SVC** is a singing voice conversion (SVC) model finetuned from **SoulX-Singer**. Singing Voice Conversion aims to transform a source singing recording into the target singer’s voice while preserving the original melody, rhythm, and lyrical content. Based on the strong generative capability of SoulX-Singer, SoulX-Singer-SVC enables high-quality singing voice conversion directly from raw singing audio, without requiring lyric or MIDI transcriptions.
+
+---
+
+## 🎛️ Loxi Singer Studio
+
+**Loxi Singer Studio** is a desktop app for creating, editing, and mixing vocals with SoulX-Singer. Start with MIDI and lyrics, or import a recording to separate the vocals, transcribe them into notes and lyrics, or change the singer’s voice while preserving the melody and phrasing. All processing runs locally.
+
+**[Download Loxi Singer Studio for macOS, Windows, and Linux](https://github.com/Soul-AILab/SoulX-Singer/releases/latest)**
 
 ---
 
@@ -74,6 +83,8 @@
 ---
 
 ## 📰 News
+- **[2026-12-25]** [Loxi Singer Studio v1.0.0](https://github.com/Soul-AILab/SoulX-Singer/releases/tag/studio-v1.0.0) is now available for macOS, Windows, and Linux.
+- **[2026-12-25]** New MeanFlow checkpoints for [SVS](https://huggingface.co/Soul-AILab/SoulX-Singer/blob/main/model-mf.pt) and [SVC](https://huggingface.co/Soul-AILab/SoulX-Singer/blob/main/model-svc-mf.pt) can approach the quality of the original 32-step models in just 4–8 steps.
 - **[2026-03-16]** [SoulX-Singer-SVC](https://huggingface.co/Soul-AILab/SoulX-Singer/blob/main/model-svc.pt) is released, and [SoulX-Singer Online Demo](https://huggingface.co/spaces/Soul-AILab/SoulX-Singer) has been updated to support singing voice conversion (SVC).
 - **[2026-02-12]** [SoulX-Singer Eval Dataset](https://huggingface.co/datasets/Soul-AILab/SoulX-Singer-Eval-Dataset) is now available on Hugging Face Datasets.
 - **[2026-02-09]** [SoulX-Singer Online Demo](https://huggingface.co/spaces/Soul-AILab/SoulX-Singer) is live on Hugging Face Spaces — try singing voice synthesis in your browser.
