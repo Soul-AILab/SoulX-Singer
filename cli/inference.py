@@ -10,6 +10,7 @@ from omegaconf import DictConfig
 
 from soulxsinger.utils.file_utils import load_config
 from soulxsinger.models.soulxsinger import SoulXSinger
+from soulxsinger.models.modules.decoder import load_singer_weights
 from soulxsinger.utils.data_processor import DataProcessor
 
 
@@ -41,18 +42,17 @@ def build_model(
     print("Model initialized.")
     print("Model parameters:", sum(p.numel() for p in model.parameters()) / 1e6, "M")
     
-    checkpoint = torch.load(model_path, weights_only=False, map_location="cpu")
-    if "state_dict" not in checkpoint:
-        raise KeyError(
-            f"Checkpoint at {model_path} has no 'state_dict' key. "
-            "Expected a checkpoint saved with model.state_dict()."
-        )
-    model.load_state_dict(checkpoint["state_dict"], strict=True)
-    
+    load_singer_weights(model, model_path)
+
     if use_fp16 and ((isinstance(device, str) and device.startswith("cuda")) or (hasattr(device, "type") and getattr(device, "type", None) == "cuda")):
-        model.half()
-        model.mel.float()
-        print("Model converted to FP16 (mel kept in FP32).")
+        if getattr(model, "meanflow", False):
+            # MeanFlow uses selective FP16 through autocast in infer(); keep
+            # vocoder, mel, rotary frequencies and normalization in FP32.
+            print("MeanFlow: selective FP16 enabled during inference.")
+        else:
+            model.half()
+            model.mel.float()
+            print("Model converted to FP16 (mel kept in FP32).")
     model.eval()
     model.to(device)
     print("Model checkpoint loaded.")
@@ -102,13 +102,27 @@ def process(args, config, model: torch.nn.Module):
             "target": infer_target_data,
         }
 
+        n_steps = getattr(args, "n_steps", None)
+        cfg = getattr(args, "cfg", None)
+        if getattr(model, "meanflow", False):
+            n_steps = 4 if n_steps is None else n_steps
+            cfg = 0.0 if cfg is None else cfg
+            if n_steps not in (1, 2, 4, 8) or cfg != 0:
+                raise ValueError(
+                    "MeanFlow supports 1, 2, 4 or 8 steps with cfg=0 "
+                    "(guidance is built into the weights)."
+                )
+        else:
+            n_steps = config.infer.n_steps if n_steps is None else n_steps
+            cfg = config.infer.cfg if cfg is None else cfg
+
         with torch.no_grad():
             generated_audio = model.infer(
                 infer_data,
                 auto_shift=args.auto_shift,
                 pitch_shift=args.pitch_shift,
-                n_steps=config.infer.n_steps,
-                cfg=config.infer.cfg,
+                n_steps=n_steps,
+                cfg=cfg,
                 control=args.control,
                 use_fp16=args.use_fp16,
             )
@@ -143,6 +157,14 @@ if __name__ == "__main__":
     parser.add_argument("--save_dir", type=str, default='outputs')
     parser.add_argument("--auto_shift", action="store_true")
     parser.add_argument("--pitch_shift", type=int, default=0)
+    parser.add_argument(
+        "--n_steps", type=int, default=None,
+        help="Sampling steps (MeanFlow: 1/2/4/8, defaults to 4; CFM: defaults to config.yaml)",
+    )
+    parser.add_argument(
+        "--cfg", type=float, default=None,
+        help="CFG scale (MeanFlow must be 0; CFM: defaults to config.yaml)",
+    )
     parser.add_argument(
         "--control",
         type=str,

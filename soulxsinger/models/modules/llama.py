@@ -254,9 +254,18 @@ class DiffLlama(LlamaModel):
         # condition mel
         x = self.mel_mlp(x)
 
-        # diffusion step embedding
-        diffusion_step = self.diff_step_embedding(diffusion_step).to(x.device)
-        diffusion_step = self.diff_step_mlp(diffusion_step)  # (B, C)
+        # Diffusion step embedding.
+        # Original CFM passes a scalar time (B,); MeanFlow passes (t, h) (B, 2)
+        # and uses the interval projection to condition adaptive normalization.
+        with torch.autocast(x.device.type, enabled=False):
+            embedding = self.diff_step_embedding
+            if hasattr(self, "interval"):
+                t, h = diffusion_step.float().unbind(-1)
+                delta = embedding(h) - embedding(torch.zeros_like(h))
+                diffusion_step = self.diff_step_mlp(embedding(t)) + self.interval(delta)
+            else:
+                diffusion_step = self.diff_step_mlp(embedding(diffusion_step.float()))
+        diffusion_step = diffusion_step.to(x.device)
         x = x + cond_embedding
 
         inputs_embeds = x

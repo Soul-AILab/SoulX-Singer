@@ -152,7 +152,7 @@ class SoulXSinger(nn.Module):
         if gt_note_pitch is None or pt_note_pitch is None:
             gt_note_pitch, pt_note_pitch = torch.zeros_like(gt_note_type).int().to(gt_note_type.device), torch.zeros_like(pt_note_type).int().to(pt_note_type.device)
 
-        use_fp16 = use_fp16 and pt_wav.is_cuda
+        use_fp16 = use_fp16 and pt_wav.is_cuda and getattr(self, "meanflow", False)
         # mel is kept in fp32 (see build_model: model.mel.float() after model.half())
         pt_mel = self.mel(pt_wav.float() if pt_wav.dtype != torch.float32 else pt_wav)
         if use_fp16:
