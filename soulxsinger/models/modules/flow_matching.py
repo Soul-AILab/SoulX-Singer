@@ -261,6 +261,31 @@ class FlowMatchingTransformer(nn.Module):
         cfg=1.0,
         rescale_cfg=0.75,
     ):
+        if hasattr(self.diff_estimator, "interval"):
+            # MeanFlow: guidance is distilled into the weights, so evaluate at
+            # the left endpoint and accumulate target frames in FP32.
+            if n_timesteps not in (1, 2, 4, 8) or cfg != 0:
+                raise ValueError(
+                    "MeanFlow requires 1, 2, 4 or 8 steps and fixed guidance (cfg=0)"
+                )
+            batch, frames = cond.shape[:2]
+            start = prompt.size(1)
+            if frames <= start:
+                raise ValueError("Empty MeanFlow target")
+            xt = torch.randn(
+                batch, frames - start, self.mel_dim,
+                device=cond.device, dtype=torch.float32,
+            )
+            mask = xt.new_ones((batch, frames))
+            h = 1.0 / n_timesteps
+            schedule = torch.arange(n_timesteps, device=cond.device, dtype=torch.float32) * h
+            times = torch.stack((schedule, torch.full_like(schedule, h)), dim=1)
+            for step in times:
+                joint = torch.cat((prompt.to(cond.dtype), xt.to(cond.dtype)), dim=1)
+                velocity = self.diff_estimator(joint, step.expand(batch, 2), cond, mask)
+                xt.add_(velocity[:, start:].float(), alpha=h)
+            return xt.to(cond.dtype)
+
         h = 1.0 / n_timesteps
         prompt_len = prompt.shape[1]
         target_len = cond.shape[1] - prompt_len
@@ -278,35 +303,38 @@ class FlowMatchingTransformer(nn.Module):
             device=cond.device,
             requires_grad=False,
         )
-        xt = z
+        xt = z.float()
 
         # t from 0 to 1: x0 = z ~ N(0, 1)
         for i in range(n_timesteps):
-            xt_input = torch.cat([prompt, xt], dim=1)
+            step_input = xt.to(cond.dtype)
             t = (0 + (i + 0.5) * h) * torch.ones(
-                z.shape[0], dtype=z.dtype, device=z.device
+                z.shape[0], dtype=torch.float32, device=z.device
             )
-            flow_pred = self.diff_estimator(xt_input, t, cond, xt_mask)
+            flow_pred = self.diff_estimator(
+                torch.cat([prompt, step_input], dim=1), t, cond, xt_mask
+            )
             flow_pred = flow_pred[:, prompt_len:, :]
 
             # cfg
             if cfg > 0:
                 uncond_flow_pred = self.diff_estimator(
-                    xt, t, torch.zeros_like(cond)[:, : xt.shape[1], :], x_mask
+                    step_input, t, torch.zeros_like(cond)[:, : xt.shape[1], :], x_mask
                 )
+                flow_pred = flow_pred.float()
+                uncond_flow_pred = uncond_flow_pred.float()
                 pos_flow_pred_std = flow_pred.std()
                 flow_pred_cfg = flow_pred + cfg * (flow_pred - uncond_flow_pred)
                 rescale_flow_pred = (
-                    flow_pred_cfg * pos_flow_pred_std / flow_pred_cfg.std()
+                    flow_pred_cfg * pos_flow_pred_std / flow_pred_cfg.std().clamp_min(1e-8)
                 )
                 flow_pred = (
                     rescale_cfg * rescale_flow_pred + (1 - rescale_cfg) * flow_pred_cfg
                 )
 
-            dxt = flow_pred * h
-            xt = xt + dxt
+            xt = xt + flow_pred.float() * h
 
-        return xt
+        return xt.to(cond.dtype)
     
     @torch.no_grad()
     def reverse_diffusion_v2(

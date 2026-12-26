@@ -219,7 +219,7 @@ class SoulXSingerSVC(nn.Module):
         else:
             pitch_shift = pitch_shift
 
-        use_fp16 = use_fp16 and pt_wav.is_cuda
+        use_fp16 = use_fp16 and pt_wav.is_cuda and getattr(self, "meanflow", False)
         # mel is kept in fp32 (see build_model: model.mel.float() after model.half())
         pt_mel = self.mel(pt_wav.float() if pt_wav.dtype != torch.float32 else pt_wav)
         if use_fp16:

@@ -3,6 +3,36 @@ import torch.nn as nn
 
 from soulxsinger.models.modules.flow_matching import FlowMatchingTransformer
 
+MEANFLOW_INTERVAL_KEY = "cfm_decoder.model.diff_estimator.interval.weight"
+
+
+def load_singer_weights(model, path):
+    """Load original CFM or MeanFlow single-file checkpoints.
+
+    MeanFlow adds one ``interval`` Linear(dim, dim, bias=False) layer to the
+    diffusion estimator. Detect it from the state dict before loading so both
+    checkpoint generations work with strict=True.
+    """
+    checkpoint = torch.load(path, map_location="cpu", weights_only=False)
+    if not isinstance(checkpoint, dict) or "state_dict" not in checkpoint:
+        raise KeyError(
+            f"Checkpoint at {path} has no 'state_dict' key. "
+            "Expected a checkpoint saved with model.state_dict()."
+        )
+    state = checkpoint["state_dict"]
+    model.meanflow = MEANFLOW_INTERVAL_KEY in state
+    if model.meanflow:
+        dit = model.cfm_decoder.model.diff_estimator
+        dim = dit.diff_step_embedding.dim
+        dit.interval = nn.Linear(dim, dim, bias=False)
+    model.load_state_dict(state, strict=True)
+    print(
+        "Loaded MeanFlow checkpoint (4-8 steps, cfg=0)."
+        if model.meanflow else
+        "Loaded original CFM checkpoint (32 steps, cfg=3)."
+    )
+    return model
+
 
 class CFMDecoder(nn.Module):
     def __init__(self, config):

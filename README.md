@@ -142,6 +142,8 @@ hf download Soul-AILab/SoulX-Singer --local-dir pretrained_models/SoulX-Singer
 hf download Soul-AILab/SoulX-Singer-Preprocess --local-dir pretrained_models/SoulX-Singer-Preprocess
 ```
 
+> **MeanFlow checkpoints (optional):** `model-mf.pt` (SVS) and `model-svc-mf.pt` (SVC) are distilled MeanFlow versions that match the quality of the original 32-step CFM models in just 4–8 steps. Point `--model_path` to a `*-mf.pt` file and the loader automatically detects the `interval` layer and switches to MeanFlow sampling (`--n_steps` in `{1, 2, 4, 8}`, default 4; `--cfg` must be `0`). The original `model.pt` / `model-svc.pt` keep their existing 32-step / CFG=3 behavior.
+
 
 ### 4. Run the Demo
 
