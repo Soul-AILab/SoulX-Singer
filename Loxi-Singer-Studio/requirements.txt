@@ -1,0 +1,9 @@
+PySide6-Essentials==6.8.3; sys_platform != "darwin"
+PySide6-Essentials==6.9.3; sys_platform == "darwin"
+pygame==2.6.1
+mido==1.3.3
+pypinyin==0.55.0
+ToJyutping==3.2.0
+numpy==1.26.4
+soundfile==0.13.1
+uv==0.9.18

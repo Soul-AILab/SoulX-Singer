@@ -1,0 +1,316 @@
+{
+  "algorithm": "sha256(raw 32-byte seed || UTF-8 dimension key), big-endian integer modulo branch count",
+  "tree_sha256": "5d24eef03a42fef98013451d7cf16f282b56ecbbbc101292b7581c87e9c82292",
+  "candidates": [
+    {
+      "id": 1,
+      "seed": "5cdf5dbfb060ae65c3c1ecbdff6066e64afc776cee3a6d7d2eaaf1650313880d",
+      "hashes": {
+        "language": "4c37a801fa606683e9b04a275729aae30c047f53807a8f4e02e72e796cbaea15",
+        "layout": "a03a5f677e4b130374501ecc78106fe52dfef82a0cdb03cca4f947f3a33622f5",
+        "type": "6d214b0e9896b6d48a6747341e5aa5422e91c2df9c5166214a87a9bdc5336c54",
+        "palette": "8ff623b13a797a1091ee3c8f534d6785c305f24e31fbdb7a89fc5aae54877c67",
+        "component": "558520b9202470d45938a795d7432c2314388927ad4e8e485ba3fc2cb309bbad",
+        "material": "af3aac53c0343d5f3e58f87ffe9c418b7f183ba4d4c6d4ddd65afc8a5882d79b",
+        "density": "4a14dd2718303070e5ccf4f127b6a41a49b9503670d25b320ff30c64cae677c1",
+        "feedback": "0407d201b0bdc46fd4a4ea258bd3c2815f347e0c21ddf6c96152f152fda1177d"
+      },
+      "choices": {
+        "language": 5,
+        "layout": 3,
+        "type": 2,
+        "palette": 5,
+        "component": 5,
+        "material": 5,
+        "density": 5,
+        "feedback": 1
+      }
+    },
+    {
+      "id": 2,
+      "seed": "ff37eded62104cb715952e2a9ca2cd7675a546143cbfe4ba579e9d29b153aa34",
+      "hashes": {
+        "language": "db94f62dfd4d3bbd65a753ec14b51f1b6de74907afa0b95a4a6f7a3c567eeeb9",
+        "layout": "8790408ea464a9efc8c9477b9460488746b032d464a10bb6af9d11299c7b1954",
+        "type": "6ffa46907604896572e82355fb03549110dd2b313e7bd6410249aa088a2f726f",
+        "palette": "2e6717ce3a75cd3a5dcad5160daa96951feb442bd79f4d11aef3b79816d814a2",
+        "component": "5bdb14601d7fff4963a6cc2c0bb5a680440e8c15a431bcf0b3d1b2ca654223d5",
+        "material": "9e4d80dcd6074b9233cba2d4a6ce45011792ee7eebc29a629e55e7ec1bed1dfd",
+        "density": "f41d11abc4c584fdb630e764cca42c665bdbb72b9394abb721d79b3de8fc9ea3",
+        "feedback": "b61847611600ad327d9d31821e301b2da2c6f454f7421198829851da066cf202"
+      },
+      "choices": {
+        "language": 1,
+        "layout": 4,
+        "type": 1,
+        "palette": 2,
+        "component": 1,
+        "material": 5,
+        "density": 1,
+        "feedback": 0
+      }
+    },
+    {
+      "id": 3,
+      "seed": "de3e389913c04bae0072e87395aa0231c61affe3f94f89f32bd4f7c4faeee4ed",
+      "hashes": {
+        "language": "b4510c4deb202befcf38180150a97e65c28a88f7dfc98dd749fc1c3c3102cb44",
+        "layout": "8027f6cf2156eba3882719e8bedd8eaa7f869bd376f0d00864c280bec929b2d4",
+        "type": "93b87b4069ba5267de194e255bc6955bae505ad6bf684c9d8333d1d40fecfbe9",
+        "palette": "09590c7fed855dca5b76ff0e535108bfab93eb8ed10943484f7e911aeffb1ce7",
+        "component": "8f905482a065c712f6dbc11beab08af0b1653874bb509fbc6e26ba221b05060d",
+        "material": "a78d20bbe7f1f98d363ce6392625c4061cab0e78a658a6f8cedf00f949d14659",
+        "density": "0d8586986ff8432b50a523bffec173ff1df8df9b2f133d49dbd52a0cece220a7",
+        "feedback": "b8b60c7f4718b8c9d72a51f6ca5cb6d64299b27ebbf61b7aa5133187c48a94ad"
+      },
+      "choices": {
+        "language": 2,
+        "layout": 0,
+        "type": 1,
+        "palette": 5,
+        "component": 5,
+        "material": 5,
+        "density": 3,
+        "feedback": 1
+      }
+    },
+    {
+      "id": 4,
+      "seed": "32ec2d62c7666e1f1400a280165d5d1fe2d30aba1ccc3821c17445f617518299",
+      "hashes": {
+        "language": "2c394e0914668a6dc0a9334049c784d09bc91e9b6750cfa84c2562edcd65e12d",
+        "layout": "25af92e984e4968fac681246307df237803b6cffad1316d63e0b92e39fc27d4d",
+        "type": "d4c81328b24b4841384bf34789726c0b00fb2e55c27de3ed5bfe6a7700388ab5",
+        "palette": "de1bda51702aac422e070719af9999fb729e2355cf371fdb82eef38bcdc90aca",
+        "component": "9153ecfc2bb418d8835abdc81a3553d8b1ac37869b80fd0a2ef94a9f7c102ddb",
+        "material": "982c6b190c3478b95e6d887100c4cddf067130234257701903376ba40b5688e9",
+        "density": "334e827b057f3cd81fa6fc005fa8b930082ebe03dec5afd5e2b7cd3c98e3b30d",
+        "feedback": "5fb771cf19640ac88fc038ab01cda7d40e6574cca9539a6f270c91a0fdfd67ae"
+      },
+      "choices": {
+        "language": 3,
+        "layout": 1,
+        "type": 3,
+        "palette": 0,
+        "component": 1,
+        "material": 3,
+        "density": 5,
+        "feedback": 4
+      }
+    },
+    {
+      "id": 5,
+      "seed": "35a8d0a680e894c32eb6ca18613ea4f147e8091d907fe9dc924b920175caf0ea",
+      "hashes": {
+        "language": "9c44ccd309438df03ae9213d7fc4ce16e405aba19154146484c7a63622bc5da3",
+        "layout": "02f71d719e58f4f0155777d3d095ca660bebbd36b52267d50e1327af36f342b0",
+        "type": "c4c53e8ad230cacec1cfc0a61dd6a96cb4eed76fb8f400e597d593fbb0a1a35b",
+        "palette": "eebaafb7de3260636adbd16b667b2a1b7fcfdba89e0b611c07c7478590d14d4b",
+        "component": "b2fbe0eb75a6a50f0ce96366196f52a77a333fc9f0ddd37f6be73652b567041c",
+        "material": "07d0b57e922254abdf1d9b3747c5a3938df81b5771770a3876eb375a64632482",
+        "density": "ad814690f8007096f8348256666dddcb319434b4ea6dfedc90880ff7b58d1dce",
+        "feedback": "7ea9e336595536dc8f20854541392c96a998678b9d4271debc17a0548b26b81c"
+      },
+      "choices": {
+        "language": 3,
+        "layout": 0,
+        "type": 5,
+        "palette": 1,
+        "component": 2,
+        "material": 4,
+        "density": 4,
+        "feedback": 4
+      }
+    },
+    {
+      "id": 6,
+      "seed": "ceefcfb8e09feb97aa3111521d7c9891b279ace0f5c115e702a9d796ba80cf83",
+      "hashes": {
+        "language": "5ae23ddd2392c69ca20715ebcabb3975b4d6a2749e998d562e46fa71d1024661",
+        "layout": "c7a37bc5bd0ebd08a33b4423ee996038f35611f152061e16fd664bb56f3c4f2b",
+        "type": "1975a3b34e28b662f5369d22abfb09f3dc1c4350efd6fc17f5a98aeceb12eb5d",
+        "palette": "c4cf67408a509641232140118da6bc64732d8417f5fa13f16a2da55053841c3c",
+        "component": "c97a42808a3efb0dd0770d1937c1298b2c38129662b2bba8c2d3597ab53b412b",
+        "material": "1708129de5a83701f4f93bc2a0fc54cfe3784398b2cd63f843c58f9c085374f7",
+        "density": "eee8bef9fc94e34cd23cc557b842617133827ac80bdcce15962197a235bd9a04",
+        "feedback": "7ef3f6a85e0da407786085a249d6c55180c51760f87f79be9975ba64f567baf0"
+      },
+      "choices": {
+        "language": 3,
+        "layout": 5,
+        "type": 5,
+        "palette": 0,
+        "component": 1,
+        "material": 5,
+        "density": 4,
+        "feedback": 4
+      }
+    },
+    {
+      "id": 7,
+      "seed": "3bc38ea25d71a87462185039798ae9fa983e8912750411263463b5dc0e5d04f7",
+      "hashes": {
+        "language": "5573169c8add74ca6813cd96edd19da6983ff3590feee8aeb4394f51013bcc6d",
+        "layout": "860f9496d92e4cf7adc95e46ba621063cf7bd741bc8b12e862ce3e849c685a7d",
+        "type": "f262b54a0618002ce162dd464d23eb2e2b31cadbaab2a50bfa62a71684d32c2e",
+        "palette": "0d513378eed33d3ff38c2c780357d35969fce01c25dd53db37161f71e88c08f1",
+        "component": "1ac7aba571675dcbb672ee832e5ec5a67e8bfcd5490d25c9eb45c6a8bed26feb",
+        "material": "048246ed0a065870a2f0e9b86671a78539166040f9e8bc973d8e1803d20db36e",
+        "density": "3985bb1dca07d8b0d37b83e7a1c714b7d7612baedd984748262cdbb2027a0ca3",
+        "feedback": "a2eae540a55ed7efe44ebe0fb44fa5b89ba4c69ea68ef0d280b9f28add35e5c6"
+      },
+      "choices": {
+        "language": 3,
+        "layout": 5,
+        "type": 2,
+        "palette": 3,
+        "component": 1,
+        "material": 0,
+        "density": 3,
+        "feedback": 2
+      }
+    },
+    {
+      "id": 8,
+      "seed": "37643cc8b5d6f3a325c7dd78823bfc6d554782dccdef1ed9c13e5409dc788d9d",
+      "hashes": {
+        "language": "19349182e0d4e849b9b05fe8ce52effaf045304b519d5c7a7abe6c797ee07972",
+        "layout": "660595373558b9512744330b165c7b3f0530e8720212bbd1538edd9a8ff6a16d",
+        "type": "c24b279eacd59496a494b52fb955d56365d2c4acedf03583644fbcd23f4cf1e6",
+        "palette": "5781d1d2028ea104a14994853d21e64800ec4ef647e68102971109a9e6a5eff5",
+        "component": "dfdbfa5191bbccb37776ce819c79ec197114bd8c6e2796b010c7627aea68a6f5",
+        "material": "ca42b36ad9c14c4d4ffcc0b906dafb2c12e1d53ae22358f357e689da61921eb2",
+        "density": "fbdffada73ae2db14607e862b8ea5bd7306f5135317c831f5663c9a3a4fa42e2",
+        "feedback": "8be25c77a1f7825b6c86e27150f2461593350c164df0e23ed4b9f9e5d52be732"
+      },
+      "choices": {
+        "language": 2,
+        "layout": 3,
+        "type": 4,
+        "palette": 1,
+        "component": 3,
+        "material": 0,
+        "density": 0,
+        "feedback": 4
+      }
+    },
+    {
+      "id": 9,
+      "seed": "62a6384bfc67b00c86aa3d3c1b1117f6e4896a4ae8255a0b1a412e1d834c7c7c",
+      "hashes": {
+        "language": "2de3aebdb10ac68f576e13590c521754df1e2c8638d52f8050998f4ad236fac4",
+        "layout": "7410f3c8ba89b46eb8279eff169753638bb6ed8d7901f98e4e5b021913173029",
+        "type": "f379f12120ced59e25018aa8c56c48ee0e73760e3a22e4fd9ccf04bb8cafbadb",
+        "palette": "d7e8e33a5db52737b61b51de3887f11d577ebb7bfb5af560a570c1b518f61873",
+        "component": "a5aa843c8210e3bdbceb027f1d124450c976fcca08114a5a49252f0d41aa0bb4",
+        "material": "59b248444fe1e8a2176f7af7f0d30e334a032e4c1d629cf7db46504b714fece6",
+        "density": "569ae2dba4ced72918cf2ef339a6fc741897ec16bf5ea5137ec75fd132995db9",
+        "feedback": "5033fad358415bdcc3a8a7b7ba61f9e6b77681da6b909f4be68e08df45e4242f"
+      },
+      "choices": {
+        "language": 2,
+        "layout": 1,
+        "type": 3,
+        "palette": 3,
+        "component": 4,
+        "material": 4,
+        "density": 3,
+        "feedback": 3
+      }
+    },
+    {
+      "id": 10,
+      "seed": "999764dbdb4db3f027efdb19e7dfca83255d0ad41006f9f57144843839177ee4",
+      "hashes": {
+        "language": "fe03e1b0755145fa2481dad57e42f9fd2c2329cd061c33f79c982b154efd96bb",
+        "layout": "157828d623a472a68af73ec5f991ec2b19261140a932ac952f0a1b042ffd37f0",
+        "type": "596c5f3a46c1617b794deb404acaacaf44c0712330666dbd8747d53a1bd8c751",
+        "palette": "c3fb7b353f57e18b824890f10ccaeac1c411cc0c647e8f010fdd0368d280d31d",
+        "component": "42e1950444c2f1d40729eae0d8ad1ab2932081775929017c504431cdb1cbc5eb",
+        "material": "e50cde2e9fad40ccdc3a81bafb283f44ce49ac347bc24c49e5a261736a08a2b3",
+        "density": "8d15ea1ae38382ce3b2016cacf0cb18a8bc5d7a5bb34c6e821cbd54f30a4b33c",
+        "feedback": "d2f75d16883174db6df48125f2daf00ae2650ba202d8673a7b7ba1ede41713a0"
+      },
+      "choices": {
+        "language": 1,
+        "layout": 0,
+        "type": 5,
+        "palette": 1,
+        "component": 5,
+        "material": 5,
+        "density": 0,
+        "feedback": 2
+      }
+    },
+    {
+      "id": 11,
+      "seed": "84a5afba104e8538b7cd45e9a3c6d3b399f7598989ae4c37dd5435a16fd06f9b",
+      "hashes": {
+        "language": "6983811cd8f41b43446ff74a708804d359eaa644045c427e37259c7af2a30bc9",
+        "layout": "18e2729c5f8e2655d041569388ef8b63e0c05f0e3f7fcb001cdd8f89a3fa2745",
+        "type": "2d4507960b9aea861735a5b435436498daa3a245eaa3bd57dbc92920ac41cd20",
+        "palette": "1d712c7917526b11f5162c8b6d526b673207bd03cf6ac4feb3e483f1d89d9929",
+        "component": "b177035c0653234dd353739934cb09372ebcb6369ee67a4c99dc77d2695df587",
+        "material": "7d11acc8604fcde0f16bfb790aaefd22d9afff19b2ade50f87e1f15e7745d5f7",
+        "density": "20c47e8cd0d09df68de085edb17102050004d19009cbfeb559c66fc155b05d7b",
+        "feedback": "e766730eedb8777003d9d997551cb55a04d6f390e6d7c32757d24b1fa549621c"
+      },
+      "choices": {
+        "language": 1,
+        "layout": 1,
+        "type": 0,
+        "palette": 1,
+        "component": 5,
+        "material": 5,
+        "density": 1,
+        "feedback": 0
+      }
+    },
+    {
+      "id": 12,
+      "seed": "ec95c93bca6131d5095199eb04d0428e12c051a1c0bac8edd87dec2df5f6cf35",
+      "hashes": {
+        "language": "1daadae4b11eda2047810b3dba98da0186bf95ab58fc4e81c0cf868d063902e5",
+        "layout": "f93232916189cae05c1e7096b3bcbd63b85c6311f53d1d68bf541c945d10db8f",
+        "type": "71bc119fde621a6aff9235089c8c8e7a5309fe2be47b492bb96e667c5da36080",
+        "palette": "ae967a81eb29f0f1c2a87fc2e66d90e0588a19004aa9c38ceedf682eb8578c09",
+        "component": "90d7787082ff4e0820260018238851d281767a7a618c9b79527a179c9341dbf2",
+        "material": "bd659b1a7a5f995b6157c597a4dbe81f89d870dc1d5b5a044fc022cbe4294354",
+        "density": "40d22d6286af9ed46b3ace3fe933aa85d92c87d7739a6dbdca5c4bd64d7745eb",
+        "feedback": "0236d6661353c6d73723e538aa35cc391d8cf120354edc3096262893ea59b8a8"
+      },
+      "choices": {
+        "language": 5,
+        "layout": 1,
+        "type": 4,
+        "palette": 1,
+        "component": 0,
+        "material": 4,
+        "density": 1,
+        "feedback": 4
+      }
+    }
+  ],
+  "combinations": 495,
+  "selected": [
+    1,
+    2,
+    5,
+    9
+  ],
+  "rank": [
+    4,
+    12,
+    18,
+    116,
+    4
+  ],
+  "pair_distances": [
+    18,
+    20,
+    20,
+    20,
+    20,
+    18
+  ]
+}
