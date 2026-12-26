@@ -163,7 +163,10 @@ class SoulXSinger(nn.Module):
         len_prompt = pt_note_pitch.shape[1]
         len_prompt_mel = pt_f0.shape[1]
 
-        note_pitch = torch.cat([pt_note_pitch, gt_note_pitch], 1)
+        # The prompt waveform stays in its original key. Only transpose voiced target notes.
+        if control == "score" and f0_shift:
+            gt_note_pitch = torch.where(gt_note_pitch > 0, gt_note_pitch + f0_shift, gt_note_pitch)
+        note_pitch = torch.cat([pt_note_pitch, gt_note_pitch], 1).clamp(0, 255)
         note_text = torch.cat([pt_note_text, gt_note_text], 1)
         note_type = torch.cat([pt_note_type, gt_note_type], 1)
         mel2note = torch.cat([pt_mel2note, gt_mel2note + len_prompt], 1)
@@ -171,9 +174,6 @@ class SoulXSinger(nn.Module):
         f0_course_pt = self.f0_to_coarse(pt_f0)
         f0_course_gt = self.f0_to_coarse(gt_f0, f0_shift=f0_shift * 5)
         f0_course = torch.cat([f0_course_pt, f0_course_gt], 1)
-
-        note_pitch[note_pitch > 0] = note_pitch[note_pitch > 0] + f0_shift
-        note_pitch = torch.clamp(note_pitch, 0, 255)
 
         with _autocast_if(use_fp16):
             features = self.note_pitch_encoder(note_pitch) + self.note_type_encoder(note_type) + self.note_text_encoder(note_text)
