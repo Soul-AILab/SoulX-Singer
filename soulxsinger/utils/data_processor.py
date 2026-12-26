@@ -1,4 +1,5 @@
 import json
+import math
 import torch
 import numpy as np
 import torchaudio
@@ -79,7 +80,12 @@ class DataProcessor:
         """
         sample_rate = self.sample_rate
         hop_size = self.hop_size
-        duration = sum(note_duration) * sample_rate / hop_size
+        duration = math.fsum(note_duration) * sample_rate / hop_size
+        # A complete hop can land just below an integer (e.g. 0.58 s at 50 Hz).
+        # Correct floating-point noise while still truncating partial hops.
+        nearest = round(duration)
+        if math.isclose(duration, nearest, rel_tol=0.0, abs_tol=1e-9):
+            duration = nearest
         mel2note = torch.zeros(int(duration), dtype=torch.long)
 
         ph_locations = []   # idx at mel scale and length
