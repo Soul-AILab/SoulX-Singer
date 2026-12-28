@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.cc-history/
+build/
+dist/
+*.spec
+*.wav
+.pytest_cache/
+!engine/examples/presets/*.wav
+
+# Local desktop installers never belong in the source repository
+Loxi-Singer-Studio-*.tar.gz
+Loxi-Singer-Studio-*.dmg
+Loxi-Singer-Studio-*.exe
+Loxi-Singer-Studio-*-windows-*.zip

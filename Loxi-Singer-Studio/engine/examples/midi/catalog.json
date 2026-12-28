@@ -1,0 +1,392 @@
+[
+  {
+    "id": "zh-01",
+    "title": "橘子电台",
+    "style": "轻流行",
+    "bpm": 106,
+    "language": "zh",
+    "lyrics": [
+      "橘子滚过旧窗台",
+      "收音机里云散开",
+      "我把晴天调一格",
+      "让你听见花盛开"
+    ]
+  },
+  {
+    "id": "zh-02",
+    "title": "潮汐列车",
+    "style": "民谣",
+    "bpm": 88,
+    "language": "zh",
+    "lyrics": [
+      "铁轨穿过浅蓝湾",
+      "潮水追着末班船",
+      "我在车窗画座山",
+      "等它靠上你的岸"
+    ]
+  },
+  {
+    "id": "zh-03",
+    "title": "纸灯游行",
+    "style": "圆舞曲",
+    "bpm": 123,
+    "language": "zh",
+    "lyrics": [
+      "提一盏灯去赶集",
+      "月亮藏在纸缝里",
+      "走过三条青石巷",
+      "照见小时候的你"
+    ]
+  },
+  {
+    "id": "zh-04",
+    "title": "无人便利店",
+    "style": "律动",
+    "bpm": 110,
+    "language": "zh",
+    "lyrics": [
+      "冰柜亮成一片海",
+      "汽水冒出小岛来",
+      "夜班只有猫和我",
+      "分一袋糖等天白"
+    ]
+  },
+  {
+    "id": "zh-05",
+    "title": "六月的修伞铺",
+    "style": "慢板",
+    "bpm": 76,
+    "language": "zh",
+    "lyrics": [
+      "巷口挂着半场雨",
+      "银针缝好旧天气",
+      "你撑开那一朵蓝",
+      "六月就从手中起"
+    ]
+  },
+  {
+    "id": "zh-06",
+    "title": "逆风邮差",
+    "style": "摇滚",
+    "bpm": 136,
+    "language": "zh",
+    "lyrics": [
+      "背着清晨翻过桥",
+      "风把信封吹得高",
+      "收件人是昨天我",
+      "说声出发还不早"
+    ]
+  },
+  {
+    "id": "zh-07",
+    "title": "盐和星光",
+    "style": "民谣",
+    "bpm": 94,
+    "language": "zh",
+    "lyrics": [
+      "撒一把盐进汤里",
+      "海就坐在餐桌边",
+      "星光沾上白瓷碗",
+      "一口喝光这夏天"
+    ]
+  },
+  {
+    "id": "zh-08",
+    "title": "胶片花房",
+    "style": "圆舞曲",
+    "bpm": 116,
+    "language": "zh",
+    "lyrics": [
+      "底片晾在花房中",
+      "每张相片都有风",
+      "等到花苞都睁眼",
+      "黑白也能洗出红"
+    ]
+  },
+  {
+    "id": "zh-09",
+    "title": "屋顶接力",
+    "style": "律动",
+    "bpm": 118,
+    "language": "zh",
+    "lyrics": [
+      "楼顶晾衣绳微斜",
+      "一件白衫递给夜",
+      "谁把晚霞往下传",
+      "落在街角那双鞋"
+    ]
+  },
+  {
+    "id": "zh-10",
+    "title": "北窗慢雪",
+    "style": "慢板",
+    "bpm": 70,
+    "language": "zh",
+    "lyrics": [
+      "雪把北窗写成诗",
+      "笔画比呼吸还迟",
+      "我用指尖留个洞",
+      "看你回家第几时"
+    ]
+  },
+  {
+    "id": "en-01",
+    "title": "Copper Moon",
+    "style": "民谣",
+    "bpm": 96,
+    "language": "en",
+    "lyrics": [
+      "We found a moon made of brass",
+      "Hung it up high in the glass",
+      "Now when the dark takes the street",
+      "Gold pools of light warm our feet"
+    ]
+  },
+  {
+    "id": "en-02",
+    "title": "Blue Ink",
+    "style": "慢板",
+    "bpm": 78,
+    "language": "en",
+    "lyrics": [
+      "Blue ink ran out of my pen",
+      "Left me a cove full of small",
+      "Ships made of words I once knew",
+      "All set their sails out for you"
+    ]
+  },
+  {
+    "id": "en-03",
+    "title": "Kite Club",
+    "style": "摇滚",
+    "bpm": 142,
+    "language": "en",
+    "lyrics": [
+      "Tie up the string to my bike",
+      "Ride to the top of the dike",
+      "One quick tug and off we fly",
+      "Two dots of red in the sky"
+    ]
+  },
+  {
+    "id": "en-04",
+    "title": "Tin Roof Band",
+    "style": "律动",
+    "bpm": 112,
+    "language": "en",
+    "lyrics": [
+      "Rain taps a tune on the tin",
+      "First comes the bass then we spin",
+      "Clap on the beat with your shoes",
+      "This is the band that we choose"
+    ]
+  },
+  {
+    "id": "en-05",
+    "title": "Clock Shop",
+    "style": "圆舞曲",
+    "bpm": 120,
+    "language": "en",
+    "lyrics": [
+      "Each clock is set to its own",
+      "Time in the shop made of stone",
+      "One takes a breath when we kiss",
+      "That is the one I will miss"
+    ]
+  },
+  {
+    "id": "en-06",
+    "title": "Side Street Sun",
+    "style": "轻流行",
+    "bpm": 108,
+    "language": "en",
+    "lyrics": [
+      "Sun slips in through a side street",
+      "Paints half a heart on each seat",
+      "Move just a bit to the right",
+      "Now they are one in the light"
+    ]
+  },
+  {
+    "id": "en-07",
+    "title": "Low Tide Map",
+    "style": "民谣",
+    "bpm": 84,
+    "language": "en",
+    "lyrics": [
+      "We drew a map in the sand",
+      "Marked where the wild reeds would stand",
+      "Tide took the roads out to sea",
+      "Left just your hand next to me"
+    ]
+  },
+  {
+    "id": "en-08",
+    "title": "Night Shift",
+    "style": "律动",
+    "bpm": 126,
+    "language": "en",
+    "lyrics": [
+      "Last train is gone for the night",
+      "We keep the shop full of light",
+      "Steam draws a face on the door",
+      "One cup for me and one more"
+    ]
+  },
+  {
+    "id": "en-09",
+    "title": "Green Thread",
+    "style": "圆舞曲",
+    "bpm": 114,
+    "language": "en",
+    "lyrics": [
+      "Green thread caught fast on a thorn",
+      "Trails from the coat I have worn",
+      "Trace the long line through the snow",
+      "Right to the place we should go"
+    ]
+  },
+  {
+    "id": "en-10",
+    "title": "Slow Sparks",
+    "style": "慢板",
+    "bpm": 72,
+    "language": "en",
+    "lyrics": [
+      "Slow sparks drift out of the grate",
+      "We stay up long past the late",
+      "Chime of the bell down the hall",
+      "No need to speak now at all"
+    ]
+  },
+  {
+    "id": "yue-01",
+    "title": "叮叮尾班車",
+    "style": "轻流行",
+    "bpm": 104,
+    "language": "yue",
+    "lyrics": [
+      "叮叮開到街尾站",
+      "你話行多兩個彎",
+      "我將車票摺成帆",
+      "等佢慢慢過對岸"
+    ]
+  },
+  {
+    "id": "yue-02",
+    "title": "街市清晨",
+    "style": "律动",
+    "bpm": 114,
+    "language": "yue",
+    "lyrics": [
+      "街市開檔天未光",
+      "阿姐揀咗兩斤糖",
+      "你話今晚煲碗湯",
+      "記住預埋我嗰份"
+    ]
+  },
+  {
+    "id": "yue-03",
+    "title": "天台吹水",
+    "style": "民谣",
+    "bpm": 92,
+    "language": "yue",
+    "lyrics": [
+      "天台張凳有啲斜",
+      "你拎兩罐凍啤嚟",
+      "傾到隔籬熄晒燈",
+      "仲有半句未講低"
+    ]
+  },
+  {
+    "id": "yue-04",
+    "title": "落雨收衫",
+    "style": "摇滚",
+    "bpm": 134,
+    "language": "yue",
+    "lyrics": [
+      "落雨收衫快啲啦",
+      "你喺窗邊笑到傻",
+      "一雙白襪飛過街",
+      "掛咗喺人哋屋企"
+    ]
+  },
+  {
+    "id": "yue-05",
+    "title": "茶餐廳的鐘",
+    "style": "圆舞曲",
+    "bpm": 117,
+    "language": "yue",
+    "lyrics": [
+      "茶餐廳個鐘慢咗",
+      "我叫多杯凍奶茶",
+      "等你兜個圈返嚟",
+      "仲有半塊多士呀"
+    ]
+  },
+  {
+    "id": "yue-06",
+    "title": "小巴過海",
+    "style": "律动",
+    "bpm": 122,
+    "language": "yue",
+    "lyrics": [
+      "小巴轉入隧道口",
+      "你喺後排揮吓手",
+      "成條路啲燈閃過",
+      "好似星星排住走"
+    ]
+  },
+  {
+    "id": "yue-07",
+    "title": "樓梯燈",
+    "style": "慢板",
+    "bpm": 74,
+    "language": "yue",
+    "lyrics": [
+      "樓梯燈又壞咗喇",
+      "你話唔使咁驚青",
+      "我數住你嘅腳步",
+      "一步一步跟返屋"
+    ]
+  },
+  {
+    "id": "yue-08",
+    "title": "榕樹頭",
+    "style": "民谣",
+    "bpm": 89,
+    "language": "yue",
+    "lyrics": [
+      "榕樹頭有張石凳",
+      "坐低抖吓食支冰",
+      "你講細個嗰啲事",
+      "笑到雀仔都想聽"
+    ]
+  },
+  {
+    "id": "yue-09",
+    "title": "海旁單車",
+    "style": "轻流行",
+    "bpm": 109,
+    "language": "yue",
+    "lyrics": [
+      "海旁踩車唔好急",
+      "等埋後面嗰陣風",
+      "佢帶住鹹鹹海味",
+      "一路跟我哋返工"
+    ]
+  },
+  {
+    "id": "yue-10",
+    "title": "窗邊紙船",
+    "style": "圆舞曲",
+    "bpm": 111,
+    "language": "yue",
+    "lyrics": [
+      "窗邊摺隻小紙船",
+      "寫低今日好掛住",
+      "你話聽朝潮水到",
+      "就會送到你嗰邊"
+    ]
+  }
+]
